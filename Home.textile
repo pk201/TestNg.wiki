@@ -40,6 +40,44 @@ Ans.
 < class >
 < methods >
 
+6. What is the importance of TestNG? How do you run the testNG.xml?
+Ans.
+In a Selenium TestNG project, testNg.xml is used to configure the complete test suite in a single file. Some of the features of TestNg are as follows:
+a) testng.xml file allows to include or exclude the execution of test methods and test groups
+b) It allows to pass parameters to the test cases
+c) Allows to add group dependencies
+d) Allows to add priorities to the test cases
+e) Allows to configure parallel execution of test cases
+f) Allows to parameterize the test cases
+In order to run testNg.xml, right click and select Run As > TestNg Suite.
+
+7. How to pass parameter through testNg.xml file to a test case?
+Ans.
+The parameters can be defined in testNg.xml file. These parameters can then be referenced in the source files. Eg-
+a) Create a java class as follows:
+public class ParameterizedTest {
+ @Test
+ @Parameters("browser")
+ public void parameterizedTest(String browser){
+...
+}
+
+b) Set the parameter using below syntax in the testNG.xml file:
+<parameter name="browser" value="firefox"/>
+
+8. What is TestNG Assert and list out common TestNG Assertions?
+TestNG Asserts help us to verify the condition of the test in the middle of the test run. Based on the results of the TestNg asserts we can determine whether a test is successful or not. A test is considered successful if it runs without any failures. Common assertions supported by testNg are:
+a) assertEqual(String actual,String expected)
+b) assertEqual(String actual,String expected, String message) (The string message is the error to be thrown if the actual and the expected are not the same).
+c) assertEquals(boolean actual,boolean expected)
+d) assertTrue(condition)
+e) assertTrue(condition, message)
+f) assertFalse(condition)
+g) assertFalse(condition, message)
+
+9. What is Soft Assert in TestNG?
+
+10. What is Hard Assert in TestNG?
 
 
 
