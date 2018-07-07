@@ -1,7 +1,11 @@
 TestNg questions
 1. What is TestNg?
    Ans.
-   Te
+   TestNg is a testing framework designed to simplify a many testing requirements like requirements in unit testing, integration testing etc. Writing a test with TestNG has three main steps:
+a) Write the business logic of the test and insert TestNg annotations in your code.
+b) Add information about your test (like the class name, groups you want to run etc) in a testNg.xml or build.xml file
+c) Run testNg.xml 
+
 2. dvdfv
 
 
