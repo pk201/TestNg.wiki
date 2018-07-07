@@ -66,6 +66,7 @@ b) Set the parameter using below syntax in the testNG.xml file:
 <parameter name="browser" value="firefox"/>
 
 8. What is TestNG Assert and list out common TestNG Assertions?
+Ans.
 TestNG Asserts help us to verify the condition of the test in the middle of the test run. Based on the results of the TestNg asserts we can determine whether a test is successful or not. A test is considered successful if it runs without any failures. Common assertions supported by testNg are:
 a) assertEqual(String actual,String expected)
 b) assertEqual(String actual,String expected, String message) (The string message is the error to be thrown if the actual and the expected are not the same).
@@ -76,8 +77,12 @@ f) assertFalse(condition)
 g) assertFalse(condition, message)
 
 9. What is Soft Assert in TestNG?
+Ans.
+Soft assert collects errors during @Test. Soft assert does not throw an exception when an assert fails.
 
 10. What is Hard Assert in TestNG?
+Ans.
+Hard assert throws an AssertException immediately when as assert statement fails.
 
 
 
