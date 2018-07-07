@@ -6,7 +6,41 @@ a) Write the business logic of the test and insert TestNg annotations in your co
 b) Add information about your test (like the class name, groups you want to run etc) in a testNg.xml or build.xml file
 c) Run testNg.xml 
 
-2. dvdfv
+2. What are the advantages of TestNg?
+Ans.
+a) TestNG provides parallel execution of test methods.
+b) It allows to define dependency of one test method over other method.
+c) It allows to assign priority to test methods.
+d) It allows grouping of test methods into test groups.
+
+3. General concepts used in TestNg -
+a) <b>Suite</b> : A suite is represented by one XML file. It can contain one or more tests and it is defined by < Suite > tag.
+b) <b>Test</b>: A test is represented by < test > and it can contain one or more TestNG classes.
+c) <b>Class</b>: A TestNG class is a java class that consists of atleast one TestNg annotation. It is represented by < class > tag and it can contain one or more test methods.
+d) <b>Test Method</b>: A test method is a java method annotated by @Test.
+
+4. What are the annotations used in TestNG?
+Ans.
+<b>@BeforeSuite</b>: The annotated method will be run before all tests in this suite have run. 
+<b>@AfterSuite</b>: The annotated method will be run after all tests in this suite have run. 
+<b>@BeforeTest</b>: The annotated method will be run before any test method belonging to the classes inside the < test > tag is run. 
+<b>@AfterTest</b>: The annotated method will be run after all the test methods belonging to the classes inside the < test > tag have run. 
+<b>@BeforeGroups</b>: The list of groups that this configuration method will run before. This method is guaranteed to run shortly before the first test method that belongs to any of these groups is invoked. 
+<b>@AfterGroups</b>: The list of groups that this configuration method will run after. This method is guaranteed to run shortly after the last test method that belongs to any of these groups is invoked. 
+<b>@BeforeClass</b>: The annotated method will be run before the first test method in the current class is invoked. 
+<b>@AfterClass</b>: The annotated method will be run after all the test methods in the current class have been run. 
+<b>@BeforeMethod</b>: The annotated method will be run before each test method. 
+<b>@AfterMethod</b>: The annotated method will be run after each test method.
+
+5. What is the order of TestNG tags in testNg.xml
+Ans.
+< suite >
+< test >
+< classes >
+< class >
+< methods >
+
+
 
 
 
