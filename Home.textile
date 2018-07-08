@@ -163,7 +163,21 @@ public class DataProviderClass {
 
 13. How to...
 a) Set test case priority
+Ans.
+Test case priority is used for determining the priority in which test cases need to be run. We use the priority attribute to the @Test annotation. If this is not set the test cases run in alphabetical order.Eg -
+public class PriorityTestCase{
+ @Test(priority=0)
+ public void testCase1() {  
+ system.out.println("Test Case 1");
+ }
+ @Test(priority=1)
+ public void testCase2() { 
+ system.out.println("Test Case 2");
+ }
+
 b) Create data driven framework using TestNg
+Ans.
+
 c) Run a group of test cases using TestNg
 d) Create group of groups in TestNg
 e) run test cases in parallel
