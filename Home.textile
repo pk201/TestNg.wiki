@@ -109,11 +109,13 @@ Eg-
   public class ParameterizedTest {
  
       @Test
+
       @Parameters("browser")
       public void parameterizedTest(String browser){
         ...
       }
   }
+
   In testNg.xml -
   <parameter name="browser" value="firefox"/>
 
