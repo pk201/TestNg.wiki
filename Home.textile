@@ -95,6 +95,18 @@ public class TestNGException {
  int i = 1 / 0; 
  }
 
+12. What is....
+a) Parameterized Testing 
+
+13. How to...
+a) Set test case priority
+b) Create data driven framework using TestNg
+c) Run a group of test cases using TestNg
+d) Create group of groups in TestNg
+e) run test cases in parallel
+f) Exclude a particular test group from a test case execution
+g) 
+
 
 
 
