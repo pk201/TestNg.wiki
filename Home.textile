@@ -209,6 +209,18 @@ TestNg.xml:
 </suite>
  
 d) Create group of groups in TestNg
+Ans.
+Groups can also include other groups. These groups are called MetaGroups. For example, you might want to define a group all that includes smokeTest and functionalTest. Eg -
+<groups>
+   <define name="all">
+ <include name="smokeTest"/>
+ <include name="functionalTest"/>
+   </define>
+   <run>
+         <include name="all" />
+   </run>        
+</groups>
+
 e) run test cases in parallel
 f) Exclude a particular test group from a test case execution
 g) Disable a test case in TestNg
