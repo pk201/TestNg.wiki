@@ -109,7 +109,6 @@ Eg-
   public class ParameterizedTest {
  
       @Test
-
       @Parameters("browser")
       public void parameterizedTest(String browser){
         ...
@@ -118,6 +117,16 @@ Eg-
 
   In testNg.xml -
   <parameter name="browser" value="firefox"/>
+  
+  Here is the complete testNg.xml file:
+  < suite name="softwaretestingmaterial">
+ < test name="testngTest">
+ < parameter name="browser" value="firefox"/>
+ < classes>
+ < class name="softwareTestingMaterial.ParameterizedTest" />
+ </classes>
+ </test> 
+</suite>
 
 ii) using Data providers
 Eg-
