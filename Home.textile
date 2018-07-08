@@ -222,11 +222,40 @@ Groups can also include other groups. These groups are called MetaGroups. For ex
 </groups>
 
 e) run test cases in parallel
-f) Exclude a particular test group from a test case execution
-g) Disable a test case in TestNg
-h) Skip a @Test method from execution in TestNg.
-i) Ignore a test case in TestNg
+Ans.
+We can use “parallel” attribute in testng.xml to accomplish parallel test execution in TestNG. The parallel attribute can accept four parameters:
+  i) tests – All the test cases inside <test> tag of testng.xml file will run parallel
+  ii) classes – All the test cases inside a java class will run parallel
+  iii) methods – All the methods with @Test annotation will execute parallel
+  iv) instances – Test cases in same instance will execute parallel but two methods of two different instances 
+      will run in different thread.  
 
+f) Exclude a particular test group from a test case execution
+Ans.
+By adding the exclude tag in the testng.xml. Eg -
+
+<classes>
+  <class name="TestCaseName">
+     <methods>
+       <exclude name="TestMethodNameToExclude"/>
+     </methods>
+  </class>      
+</classes>
+
+g) Disable a test case in TestNg
+Ans.
+To disable the test case we use the parameter enabled = false to the @Test annotation.
+Eg- 	
+@@Test(enabled = false)
+
+h) Skip a @Test method from execution in TestNg.
+Ans
+By using throw new SkipException(). Once SkipException() thrown, remaining part of that test method will not be executed and control will goes directly to next test method execution. Eg - 
+throw new SkipException("Skipping - This is not ready for testing ");
+
+i) Ignore a test case in TestNg
+Ans.
+Same thing as disabling a test.Set @Test(enabled = false).
 
 
 
