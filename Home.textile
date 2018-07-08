@@ -105,7 +105,9 @@ c) Run a group of test cases using TestNg
 d) Create group of groups in TestNg
 e) run test cases in parallel
 f) Exclude a particular test group from a test case execution
-g) 
+g) Disable a test case in TestNg
+h) Skip a @Test method from execution in TestNg.
+i) Ignore a test case in TestNg
 
 
 
