@@ -84,6 +84,17 @@ Soft assert collects errors during @Test. Soft assert does not throw an exceptio
 Ans.
 Hard assert throws an AssertException immediately when as assert statement fails.
 
+11. What is exception test in TestNG?
+Ans.
+TestNG gives an option for checking what type of the Exception is thrown while handling of code. The expected exception gives an option to validate while running the test case. It basically tests whether a code throws the expected exception or not.Here is an eg of how to use TestNg exception (ie expectedExceptions) parameter along with @Test annotation:
+public class TestNGException {
+ 
+ @Test(expectedExceptions = ArithmeticException.class)
+ public void testException() {
+ System.out.println("SoftwareTestingMaterial.com");
+ int i = 1 / 0; 
+ }
+
 
 
 
