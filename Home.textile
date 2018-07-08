@@ -177,8 +177,37 @@ public class PriorityTestCase{
 
 b) Create data driven framework using TestNg
 Ans.
-
+Date driven framework is used in parameterized testing using data providers. We can create a data driven framework using @DataProvider annotation.
+ 
 c) Run a group of test cases using TestNg
+Ans.
+In TestNg you can not only specify methods that belong to a group, you can also specify groups that contain other groups. TestNg can be invoked and asked to include a certain set of groups (or regular expressions) while excluding another set.
+Groups are specified in your testng.xml file and can be found either under the <test> or <suite> tag. A particular test could be applied to many groups in the java file. Eg- 
+public class TestCase1 {
+ @Test (groups = { "smokeTest", "functionalTest" })
+ public void loginTest(){
+ System.out.println("Logged in successfully");
+ }
+
+TestNg.xml:
+<suite name="softwaretestingmaterial">
+ <test name="testngTest">
+ <groups>
+          <define name="all">
+             <include name="smokeTest"/>
+             <include name="functionalTest"/>
+          </define>
+        	<run>
+ <include name="all" />
+ </run>        
+ </groups>
+ <classes>
+ <class name="softwareTestingMaterial.TestCase1" />
+ <class name="softwareTestingMaterial.TestCase2" />
+ </classes>
+ </test>
+</suite>
+ 
 d) Create group of groups in TestNg
 e) run test cases in parallel
 f) Exclude a particular test group from a test case execution
