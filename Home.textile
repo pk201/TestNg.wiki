@@ -95,8 +95,31 @@ public class TestNGException {
  int i = 1 / 0; 
  }
 
+
 12. What is....
 a) Parameterized Testing 
+Ans.
+Parameterized testing allows the developer to run the same test over and over again using different values. There are two ways to set these parameters:
+i) using testNg.xml
+Eg-
+  - Create a java test class, say, ParameterizedTest.java
+  - Add test method parameterizedTest() to your test class.
+  - Add the annotation @Parameters(“browser”) to this method. The parameter would be passed a value from 
+     testng.xml
+  public class ParameterizedTest {
+ 
+      @Test
+      @Parameters("browser")
+      public void parameterizedTest(String browser){
+        ...
+      }
+  }
+  In testNg.xml -
+  <parameter name="browser" value="firefox"/>
+
+ii) using Data providers
+Eg-
+
 
 13. How to...
 a) Set test case priority
