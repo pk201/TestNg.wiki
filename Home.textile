@@ -63,7 +63,7 @@ public class ParameterizedTest {
 }
 
 b) Set the parameter using below syntax in the testNG.xml file:
-<parameter name="browser" value="firefox"/>
+< parameter name="browser" value="firefox"/>
 
 8. What is TestNG Assert and list out common TestNG Assertions?
 Ans.
